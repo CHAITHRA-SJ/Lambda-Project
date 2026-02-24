@@ -22,7 +22,7 @@ public class Login {
 		PageFactory.initElements(driver, this);
 		act = new Actions(driver);
 	}
-	
+	// method
 	public void movetoAccount() {
 		act.moveToElement(my_account);
 		act.build().perform();
